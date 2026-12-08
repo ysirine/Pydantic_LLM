@@ -53,3 +53,6 @@ json_data='''
 input_data=json.loads(json_data)
 print("Parsed JSON:", input_data)
 validate_user_input(input_data)
+
+user_input= UserInput.model_validate_json(json_data)
+print(user_input.model_dump_json(indent=2))
