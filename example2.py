@@ -1,3 +1,4 @@
+#Pydantic BaseModel validation wth optional fields and JSON parsing
 from pydantic import BaseModel, ValidationError, EmailStr, Field
 from typing import Optional
 import json
