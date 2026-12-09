@@ -1,3 +1,4 @@
+#Pydantic BaseModel intoduction
 from pydantic import BaseModel, EmailStr
 from typing import Literal, List
 
